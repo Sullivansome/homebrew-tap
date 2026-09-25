@@ -17,7 +17,8 @@ cask "island" do
   uninstall quit: "dev.sullivansome.island"
 
   caveats <<~EOS
-    Island requires a separately purchased license for commercial activation.
+    Island requires a separately purchased Island 1.x license; there is no free trial.
+    Check purchase availability at https://island.brighteng.org/pricing/ before installing.
     Before uninstalling, run the Agent Pulse setup --remove command documented on its site.
     Your plugins and settings are preserved when uninstalling.
   EOS
