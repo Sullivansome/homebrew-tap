@@ -2,7 +2,9 @@
 
 Installation recipe for the official Island macOS application. The app is proprietary; plugins and SDK are MIT open source.
 
-After the public release and this tap are published:
+**Current release: launch preview.** Purchases are not open yet, and plugin operation requires a valid Island 1.x license. There is no free trial. Check [purchase availability](https://island.brighteng.org/pricing/) before installing.
+
+Install:
 
 ```sh
 brew install --cask Sullivansome/tap/island
@@ -19,3 +21,7 @@ Upload the exact verified binary first. Confirm an anonymous download matches th
 Uninstall preserves user settings and plugins. Remove Agent Pulse hooks with the plugin's documented `setup --remove` command before uninstalling Island. Hook removal is not an automatic cask action because it modifies other applications' configuration.
 
 [Website and purchase terms](https://island.brighteng.org/terms/)
+
+## Preview audit policy
+
+Version 1.0.0 is intentionally marked as a GitHub prerelease until the provider checkout test and launch review are complete. The exact version appears in `audit_exceptions/github_prerelease_allowlist.json`; signing, notarization, URL, checksum, and all other audit checks remain enabled. Remove the exception when the preview is promoted. No wildcard or future-version exception is permitted.

@@ -2,8 +2,7 @@ cask "island" do
   version "1.0.0"
   sha256 "80085ec4d87fba2dac9339e16ad2c8197b940bab4222792e43b86e7acd2a46ec"
 
-  url "https://github.com/Sullivansome/island-releases/releases/download/v#{version}/Island-#{version}-macos-arm64.dmg",
-      verified: "github.com/Sullivansome/island-releases/"
+  url "https://github.com/Sullivansome/island-releases/releases/download/v#{version}/Island-#{version}-macos-arm64.dmg"
   name "Island"
   desc "Desktop island for agent activity, music, and plugins"
   homepage "https://island.brighteng.org/"
