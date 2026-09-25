@@ -10,6 +10,8 @@ Install:
 brew install --cask Sullivansome/tap/island
 ```
 
+If Homebrew requests trust for this vendor tap, review [the cask](https://github.com/Sullivansome/homebrew-tap/blob/main/Casks/island.rb), run `brew trust --cask Sullivansome/tap/island`, then repeat the installation. This trusts only the Island recipe, not every item in the tap.
+
 The cask must refer to a public, versioned, Developer ID signed and notarized DMG in `Sullivansome/island-releases`. It installs `Island.app` and links `island-cli`. Only architectures present in the cask are supported by that release. A paid license is purchased separately from the Island website.
 
 ## Maintenance
