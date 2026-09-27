@@ -2,7 +2,7 @@
 
 Installation recipe for the official Island macOS application. The app is proprietary; plugins and SDK are MIT open source.
 
-**Current release: launch preview.** Purchases are not open yet, and plugin operation requires a valid Island 1.x license. There is no free trial. Check [purchase availability](https://island.brighteng.org/pricing/) before installing.
+**Current release: Island 1.0.0.** Plugin operation requires a valid Island 1.x license, available for US$19 once for two Macs. There is no free trial. [Buy a license](https://island.brighteng.org/pricing/) and activate it in Island → Settings → License.
 
 Install:
 
@@ -24,6 +24,4 @@ Uninstall preserves user settings and plugins. Remove Agent Pulse hooks with the
 
 [Website and purchase terms](https://island.brighteng.org/terms/)
 
-## Preview audit policy
-
-Version 1.0.0 is intentionally marked as a GitHub prerelease until the provider checkout test and launch review are complete. The exact version appears in `audit_exceptions/github_prerelease_allowlist.json`; signing, notarization, URL, checksum, and all other audit checks remain enabled. Remove the exception when the preview is promoted. No wildcard or future-version exception is permitted.
+Stable releases use the standard Homebrew audit checks, with no prerelease exception.
