@@ -2,7 +2,7 @@
 
 Installation recipe for the official Island macOS application. The app is proprietary; plugins and SDK are MIT open source.
 
-**Current release: Island 1.0.0.** Plugin operation requires a valid Island 1.x license, available for US$19 once for two Macs. There is no free trial. [Buy a license](https://island.brighteng.org/pricing/) and activate it in Island → Settings → License.
+**Current release: Island 1.x.** Plugin operation requires a valid Island 1.x license, available for US$19 once for two Macs. There is no free trial. [Buy a license](https://island.brighteng.org/pricing/) and activate it in Island → Settings → License.
 
 Install:
 
