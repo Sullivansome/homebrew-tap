@@ -1,6 +1,6 @@
 cask "island" do
-  version "1.0.0"
-  sha256 "80085ec4d87fba2dac9339e16ad2c8197b940bab4222792e43b86e7acd2a46ec"
+  version "1.0.1"
+  sha256 "92672e90d4dce061b3037f8795c6f5bf7c6d72c7a9b57d6a613232b6a60a99ff"
 
   url "https://github.com/Sullivansome/island-releases/releases/download/v#{version}/Island-#{version}-macos-arm64.dmg"
   name "Island"
